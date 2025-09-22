@@ -71,23 +71,30 @@ public class PlayerSelection {
             }
 
         // predicting if the player is an attacker
-        if (jerseyNumber == 7 ||jerseyNumber == 9 ||jerseyNumber == 10 || jerseyNumber == 11)
+        if (jerseyNumber == 7 ||jerseyNumber == 9 ||jerseyNumber == 10 || jerseyNumber == 11) {
             attacker = "Yes";
-        else
+        }
+        else {
             attacker = "No";
+        }
 
         //determining player's eligibility status based on weight and age ;
-        if (age >= 18 && age <= 35 && roundedWeightInKilos < 90 )
-            eligibility= "Eligible";
-        else
+        if (age >= 18 && age <= 35 && roundedWeightInKilos < 90 ) {
+            eligibility = "Eligible";
+        }
+        else {
             eligibility = "Not Eligible";
+        }
 
         //making a lineup decision based on eligibility condition
-        if (age>=20 && age <= 30)
+        if (age>=20 && age <= 30) {
             if (roundedWeightInKilos < 80)
                 decision = "Start Player";
-            else
-                decision = "Bench Player";
+        }
+
+            else {
+            decision = "Bench Player";
+        }
 
 
 
